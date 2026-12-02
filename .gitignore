@@ -1,0 +1,3 @@
+.dart_tool/
+# Advent of Code demande de ne pas publier les inputs.
+inputs/
